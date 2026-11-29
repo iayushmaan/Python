@@ -307,3 +307,56 @@ my_tuple = tuple(prime)
 print("Original List:", my_list)
 print("Prime List:", prime)
 print("Prime Tuple:", my_tuple)
+
+
+
+
+
+
+
+# QUE 9
+
+# Creating a List
+my_list = [10, 35, 20, 45, 15, 60, 25, 50, 5, 40]
+
+# Creating empty Lists
+greater = []
+smaller = []
+
+# Separating numbers
+for i in my_list:
+    if i > 25:
+        greater.append(i)
+    else:
+        smaller.append(i)
+
+# Counting elements
+print("Greater Count:", len(greater))
+print("Smaller Count:", len(smaller))
+
+# Finding Average
+print("Greater Average:", sum(greater) / len(greater))
+print("Smaller Average:", sum(smaller) / len(smaller))
+
+# Maximum and Minimum
+print("Greater Max:", max(greater))
+print("Greater Min:", min(greater))
+
+print("Smaller Max:", max(smaller))
+print("Smaller Min:", min(smaller))
+
+# Sorting Lists
+greater.sort()
+smaller.sort()
+
+# Converting into Tuples
+t1 = tuple(greater)
+t2 = tuple(smaller)
+
+# Printing Results
+print("Original List:", my_list)
+print("Greater List:", greater)
+print("Smaller List:", smaller)
+
+print("Greater Tuple:", t1)
+print("Smaller Tuple:", t2)
