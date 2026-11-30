@@ -360,3 +360,53 @@ print("Smaller List:", smaller)
 
 print("Greater Tuple:", t1)
 print("Smaller Tuple:", t2)
+
+
+
+
+
+
+
+
+# QUE 10
+
+# Creating a List
+my_list = [153, 10, 370, 25, 371, 40, 407, 50, 1634, 100]
+
+# Creating empty List
+armstrong = []
+
+# Finding Armstrong numbers
+for i in my_list:
+    temp = i
+    digits = len(str(i))
+    total = 0
+
+    while temp > 0:
+        rem = temp % 10
+        total += rem ** digits
+        temp //= 10
+
+    if total == i:
+        armstrong.append(i)
+
+# Counting Armstrong numbers
+print("Total Armstrong:", len(armstrong))
+
+# Sum of Armstrong numbers
+print("Sum:", sum(armstrong))
+
+# Maximum and Minimum
+print("Largest:", max(armstrong))
+print("Smallest:", min(armstrong))
+
+# Sorting in descending order
+armstrong.sort(reverse=True)
+
+# Converting into Tuple
+my_tuple = tuple(armstrong)
+
+# Printing Results
+print("Original List:", my_list)
+print("Armstrong List:", armstrong)
+print("Armstrong Tuple:", my_tuple)
