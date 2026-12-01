@@ -410,3 +410,46 @@ my_tuple = tuple(armstrong)
 print("Original List:", my_list)
 print("Armstrong List:", armstrong)
 print("Armstrong Tuple:", my_tuple)
+
+
+
+
+
+
+
+
+# QUE 11
+
+# Creating a List
+my_list = [16, 25, 10, 36, 49, 15, 64, 20, 81, 30]
+
+# Creating empty List
+square = []
+
+# Finding Perfect Square Numbers
+for i in my_list:
+    for j in range(1, i + 1):
+        if j * j == i:
+            square.append(i)
+
+# Counting elements
+print("Total Perfect Squares:", len(square))
+
+# Sum of Perfect Squares
+print("Sum:", sum(square))
+
+# Finding Square Root
+print("Square Roots:")
+for i in square:
+    print(i, "=", int(i ** 0.5))
+
+# Sorting List
+square.sort()
+
+# Converting into Tuple
+my_tuple = tuple(square)
+
+# Printing Results
+print("Original List:", my_list)
+print("Perfect Square List:", square)
+print("Perfect Square Tuple:", my_tuple)
