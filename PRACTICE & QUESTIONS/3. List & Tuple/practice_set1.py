@@ -453,3 +453,52 @@ my_tuple = tuple(square)
 print("Original List:", my_list)
 print("Perfect Square List:", square)
 print("Perfect Square Tuple:", my_tuple)
+
+
+
+
+
+
+
+
+# QUE 12
+
+# Creating a List
+my_list = [121, 45, 131, 78, 252, 34, 141, 90, 202, 56]
+
+# Creating empty List
+palindrome = []
+
+# Finding Palindrome Numbers
+for i in my_list:
+    temp = i
+    rev = 0
+
+    while temp > 0:
+        rem = temp % 10
+        rev = rev * 10 + rem
+        temp //= 10
+
+    if rev == i:
+        palindrome.append(i)
+
+# Counting Palindrome Numbers
+print("Total Palindrome:", len(palindrome))
+
+# Sum of Palindrome Numbers
+print("Sum:", sum(palindrome))
+
+# Largest and Smallest
+print("Largest:", max(palindrome))
+print("Smallest:", min(palindrome))
+
+# Reversing List
+palindrome.reverse()
+
+# Converting into Tuple
+my_tuple = tuple(palindrome)
+
+# Printing Results
+print("Original List:", my_list)
+print("Palindrome List:", palindrome)
+print("Palindrome Tuple:", my_tuple)
