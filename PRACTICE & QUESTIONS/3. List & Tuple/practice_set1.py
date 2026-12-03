@@ -502,3 +502,57 @@ my_tuple = tuple(palindrome)
 print("Original List:", my_list)
 print("Palindrome List:", palindrome)
 print("Palindrome Tuple:", my_tuple)
+
+
+
+
+
+
+
+
+# QUE 13
+
+# Creating a List
+my_list = [10, 15, 20, 30, 45, 50, 60, 75, 90, 100]
+
+# Creating empty Lists
+list1 = []
+list2 = []
+
+# Numbers divisible by both 2 and 5
+for i in my_list:
+    if i % 2 == 0 and i % 5 == 0:
+        list1.append(i)
+
+# Numbers divisible by 3
+for i in my_list:
+    if i % 3 == 0:
+        list2.append(i)
+
+# Counting elements
+print("Count List 1:", len(list1))
+print("Count List 2:", len(list2))
+
+# Sum of both Lists
+print("Sum List 1:", sum(list1))
+print("Sum List 2:", sum(list2))
+
+# Merging Lists
+new_list = list1 + list2
+
+# Removing duplicates
+final_list = list(set(new_list))
+
+# Sorting List
+final_list.sort()
+
+# Converting into Tuple
+my_tuple = tuple(final_list)
+
+# Printing Results
+print("Original List:", my_list)
+print("Divisible by 2 and 5:", list1)
+print("Divisible by 3:", list2)
+print("Merged List:", new_list)
+print("Final List:", final_list)
+print("Final Tuple:", my_tuple)
