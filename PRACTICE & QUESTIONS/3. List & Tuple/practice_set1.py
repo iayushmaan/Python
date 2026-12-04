@@ -556,3 +556,57 @@ print("Divisible by 3:", list2)
 print("Merged List:", new_list)
 print("Final List:", final_list)
 print("Final Tuple:", my_tuple)
+
+
+
+
+
+
+
+# QUE 14
+
+# Creating a List
+my_list = [2, 5, 8, 3, 10, 7, 12, 9, 15, 20]
+
+# Creating empty Lists
+even = []
+odd = []
+square = []
+cube = []
+
+# Separating Even and Odd Numbers
+for i in my_list:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+# Finding Square of Even Numbers
+for i in even:
+    square.append(i ** 2)
+
+# Finding Cube of Odd Numbers
+for i in odd:
+    cube.append(i ** 3)
+
+# Sum of Square and Cube Lists
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+# Maximum Values
+print("Maximum Square:", max(square))
+print("Maximum Cube:", max(cube))
+
+# Converting into Tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+# Printing Results
+print("Original List:", my_list)
+print("Even List:", even)
+print("Odd List:", odd)
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
