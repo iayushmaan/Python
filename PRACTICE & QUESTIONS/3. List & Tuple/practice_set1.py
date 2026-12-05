@@ -610,3 +610,58 @@ print("Cube List:", cube)
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+
+
+
+# QUE 15
+
+list1 = [10, 20, 30, 40, 50, 60]
+list2 = [30, 40, 50, 70, 80, 90]
+
+common = []
+only_list1 = []
+only_list2 = []
+
+# Find common elements
+for i in list1:
+    if i in list2:
+        common.append(i)
+
+# Find elements only in list1
+for i in list1:
+    if i not in list2:
+        only_list1.append(i)
+
+# Find elements only in list2
+for i in list2:
+    if i not in list1:
+        only_list2.append(i)
+
+# Merge both lists
+merged = list1 + list2
+
+# Remove duplicates
+unique = []
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Sort the final list
+unique.sort()
+
+# Convert list into tuple
+t = tuple(unique)
+
+print("Common Elements:", common)
+print("Only in List1:", only_list1)
+print("Only in List2:", only_list2)
+print("Merged List:", merged)
+print("Final List:", unique)
+print("Final Tuple:", t)
