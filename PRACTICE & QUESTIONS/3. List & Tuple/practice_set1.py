@@ -665,3 +665,51 @@ print("Only in List2:", only_list2)
 print("Merged List:", merged)
 print("Final List:", unique)
 print("Final Tuple:", t)
+
+
+
+
+
+
+
+
+# QUE 16
+my_list = [12, 5, 8, 12, 20, 5, 30, 8, 12, 40, 5]
+
+unique = []
+single = []
+duplicate = []
+
+# Remove duplicates
+for i in my_list:
+    if i not in unique:
+        unique.append(i)
+
+# Count frequency
+for i in unique:
+    count = my_list.count(i)
+
+    print(i, "appears", count, "times")
+
+    if count == 1:
+        single.append(i)
+    else:
+        duplicate.append(i)
+
+# Calculate sum
+total = sum(unique)
+
+# Find maximum and minimum
+largest = max(unique)
+smallest = min(unique)
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Single Elements:", single)
+print("Duplicate Elements:", duplicate)
+print("Unique List:", unique)
+print("Sum of Unique Elements:", total)
+print("Largest Element:", largest)
+print("Smallest Element:", smallest)
+print("Tuple:", t)
