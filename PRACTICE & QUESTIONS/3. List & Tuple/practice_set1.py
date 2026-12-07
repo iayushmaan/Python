@@ -713,3 +713,59 @@ print("Sum of Unique Elements:", total)
 print("Largest Element:", largest)
 print("Smallest Element:", smallest)
 print("Tuple:", t)
+
+
+
+
+
+
+
+
+
+# QUE 17
+my_list = [15, 22, 7, 18, 25, 30, 11, 40, 35, 50]
+
+divisible = []
+not_divisible = []
+square = []
+cube = []
+
+# Separate numbers
+for i in my_list:
+    if i % 5 == 0:
+        divisible.append(i)
+    else:
+        not_divisible.append(i)
+
+# Calculate squares
+for i in divisible:
+    square.append(i ** 2)
+
+# Calculate cubes
+for i in not_divisible:
+    cube.append(i ** 3)
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Divisible by 5:", divisible)
+print("Not Divisible by 5:", not_divisible)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Square Count:", len(square))
+print("Cube Count:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square:", max(square))
+print("Minimum Square:", min(square))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
