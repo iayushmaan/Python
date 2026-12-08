@@ -769,3 +769,60 @@ print("Minimum Cube:", min(cube))
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+
+
+# QUE 18
+my_list = [14, 21, 28, 35, 42, 49, 56, 63, 70, 77]
+
+divisible = []
+not_divisible = []
+square = []
+cube = []
+
+# Separate numbers
+for i in my_list:
+    if i % 7 == 0:
+        divisible.append(i)
+    else:
+        not_divisible.append(i)
+
+# Calculate squares
+for i in divisible:
+    square.append(i ** 2)
+
+# Calculate cubes
+for i in not_divisible:
+    cube.append(i ** 3)
+
+# Reverse lists
+square.reverse()
+cube.reverse()
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Divisible by 7:", divisible)
+print("Not Divisible by 7:", not_divisible)
+
+print("Reversed Square List:", square)
+print("Reversed Cube List:", cube)
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square:", max(square))
+print("Minimum Square:", min(square))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
