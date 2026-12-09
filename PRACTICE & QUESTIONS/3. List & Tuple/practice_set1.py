@@ -826,3 +826,67 @@ print("Minimum Cube:", min(cube))
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+# QUE 19
+my_list = [10, 15, 20, 25, 30, 35, 40, 45, 50, 55]
+
+even = []
+divisible3 = []
+common = []
+only_even = []
+only_divisible3 = []
+merged = []
+unique = []
+
+# Separate numbers
+for i in my_list:
+    if i % 2 == 0:
+        even.append(i)
+
+    if i % 3 == 0:
+        divisible3.append(i)
+
+# Find common numbers
+for i in even:
+    if i in divisible3:
+        common.append(i)
+
+# Find numbers only in even list
+for i in even:
+    if i not in divisible3:
+        only_even.append(i)
+
+# Find numbers only in divisible3 list
+for i in divisible3:
+    if i not in even:
+        only_divisible3.append(i)
+
+# Merge both lists
+merged = even + divisible3
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Sort in descending order
+unique.sort(reverse=True)
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Even List:", even)
+print("Divisible by 3:", divisible3)
+print("Common Elements:", common)
+print("Only Even:", only_even)
+print("Only Divisible by 3:", only_divisible3)
+print("Final List:", unique)
+print("Count:", len(unique))
+print("Sum:", sum(unique))
+print("Tuple:", t)
