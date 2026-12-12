@@ -890,3 +890,50 @@ print("Final List:", unique)
 print("Count:", len(unique))
 print("Sum:", sum(unique))
 print("Tuple:", t)
+
+
+
+
+
+
+
+# QUE 20
+my_list = [121, 45, 232, 56, 343, 78, 454, 89, 565, 90]
+
+palindrome = []
+non_palindrome = []
+square = []
+
+# Separate palindrome and non-palindrome numbers
+for i in my_list:
+    if str(i) == str(i)[::-1]:
+        palindrome.append(i)
+    else:
+        non_palindrome.append(i)
+
+# Calculate squares
+for i in palindrome:
+    square.append(i ** 2)
+
+# Sort palindrome list
+palindrome.sort()
+
+# Convert lists into tuples
+t1 = tuple(palindrome)
+t2 = tuple(square)
+
+print("Palindrome Numbers:", palindrome)
+print("Non-Palindrome Numbers:", non_palindrome)
+
+print("Palindrome Count:", len(palindrome))
+print("Non-Palindrome Count:", len(non_palindrome))
+
+print("Palindrome Sum:", sum(palindrome))
+print("Non-Palindrome Sum:", sum(non_palindrome))
+
+print("Largest Palindrome:", max(palindrome))
+print("Smallest Palindrome:", min(palindrome))
+
+print("Square List:", square)
+print("Palindrome Tuple:", t1)
+print("Square Tuple:", t2)
