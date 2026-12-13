@@ -937,3 +937,53 @@ print("Smallest Palindrome:", min(palindrome))
 print("Square List:", square)
 print("Palindrome Tuple:", t1)
 print("Square Tuple:", t2)
+
+
+
+
+
+
+# QUE 21
+my_list = [16, 25, 36, 49, 64, 81, 100, 121, 144, 169]
+
+perfect = []
+non_perfect = []
+square_root = []
+cube = []
+
+# Separate perfect square numbers
+for i in my_list:
+    if int(i ** 0.5) ** 2 == i:
+        perfect.append(i)
+    else:
+        non_perfect.append(i)
+
+# Calculate square roots and cubes
+for i in perfect:
+    square_root.append(int(i ** 0.5))
+    cube.append(i ** 3)
+
+# Sort square root list in descending order
+square_root.sort(reverse=True)
+
+# Convert lists into tuples
+t1 = tuple(square_root)
+t2 = tuple(cube)
+
+print("Perfect Square Numbers:", perfect)
+print("Non-Perfect Square Numbers:", non_perfect)
+
+print("Perfect Count:", len(perfect))
+print("Non-Perfect Count:", len(non_perfect))
+
+print("Perfect Sum:", sum(perfect))
+print("Non-Perfect Sum:", sum(non_perfect))
+
+print("Square Root List:", square_root)
+print("Cube List:", cube)
+
+print("Maximum Square Root:", max(square_root))
+print("Minimum Square Root:", min(square_root))
+
+print("Square Root Tuple:", t1)
+print("Cube Tuple:", t2)
