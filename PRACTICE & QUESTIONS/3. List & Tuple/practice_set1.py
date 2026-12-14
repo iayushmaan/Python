@@ -987,3 +987,67 @@ print("Minimum Square Root:", min(square_root))
 
 print("Square Root Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+# QUE 22
+my_list = [12, 17, 24, 29, 36, 41, 48, 53, 60, 67]
+
+prime = []
+non_prime = []
+square = []
+cube = []
+
+# Separate prime and non-prime numbers
+for i in my_list:
+    count = 0
+
+    if i > 1:
+        for j in range(1, i + 1):
+            if i % j == 0:
+                count += 1
+
+        if count == 2:
+            prime.append(i)
+        else:
+            non_prime.append(i)
+    else:
+        non_prime.append(i)
+
+# Calculate squares of prime numbers
+for i in prime:
+    square.append(i ** 2)
+
+# Calculate cubes of non-prime numbers
+for i in non_prime:
+    cube.append(i ** 3)
+
+# Sort lists
+prime.sort()
+non_prime.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(prime)
+t2 = tuple(non_prime)
+
+print("Prime Numbers:", prime)
+print("Non-Prime Numbers:", non_prime)
+
+print("Prime Count:", len(prime))
+print("Non-Prime Count:", len(non_prime))
+
+print("Prime Sum:", sum(prime))
+print("Non-Prime Sum:", sum(non_prime))
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Maximum Prime:", max(prime))
+print("Minimum Prime:", min(prime))
+
+print("Prime Tuple:", t1)
+print("Non-Prime Tuple:", t2)
