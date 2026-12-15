@@ -1107,3 +1107,79 @@ print("Minimum Cube:", min(cube))
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+# QUE 24
+my_list = [11, 22, 33, 44, 55, 66, 77, 88, 99, 110]
+
+div2 = []
+div3 = []
+div5 = []
+
+common = []
+only_one = []
+merged = []
+unique = []
+
+# Separate numbers
+for i in my_list:
+    if i % 2 == 0:
+        div2.append(i)
+
+    if i % 3 == 0:
+        div3.append(i)
+
+    if i % 5 == 0:
+        div5.append(i)
+
+# Find common elements
+for i in div2:
+    if i in div3 and i in div5:
+        common.append(i)
+
+# Merge all lists
+merged = div2 + div3 + div5
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Find elements present in only one list
+for i in unique:
+    count = 0
+
+    if i in div2:
+        count += 1
+    if i in div3:
+        count += 1
+    if i in div5:
+        count += 1
+
+    if count == 1:
+        only_one.append(i)
+
+# Sort final list
+unique.sort()
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Divisible by 2:", div2)
+print("Divisible by 3:", div3)
+print("Divisible by 5:", div5)
+
+print("Common Elements:", common)
+print("Elements in Only One List:", only_one)
+
+print("Merged List:", merged)
+print("Final List:", unique)
+
+print("Count:", len(unique))
+print("Sum:", sum(unique))
+
+print("Tuple:", t)
