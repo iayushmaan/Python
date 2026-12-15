@@ -1051,3 +1051,59 @@ print("Minimum Prime:", min(prime))
 
 print("Prime Tuple:", t1)
 print("Non-Prime Tuple:", t2)
+
+
+
+
+
+# QUE 23
+my_list = [5, 12, 18, 25, 30, 35, 42, 48, 55, 60]
+
+less = []
+greater = []
+square = []
+cube = []
+
+# Separate numbers
+for i in my_list:
+    if i < 30:
+        less.append(i)
+    else:
+        greater.append(i)
+
+# Calculate squares
+for i in less:
+    square.append(i ** 2)
+
+# Calculate cubes
+for i in greater:
+    cube.append(i ** 3)
+
+# Sort lists in descending order
+square.sort(reverse=True)
+cube.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Less than 30:", less)
+print("Greater than or equal to 30:", greater)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Square Count:", len(square))
+print("Cube Count:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square:", max(square))
+print("Minimum Square:", min(square))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
