@@ -1183,3 +1183,63 @@ print("Count:", len(unique))
 print("Sum:", sum(unique))
 
 print("Tuple:", t)
+
+
+
+
+
+
+# QUE 25
+my_list = [10, 25, 30, 45, 50, 65, 70, 85, 90, 100]
+
+divisible = []
+not_divisible = []
+square = []
+cube = []
+common_digits = []
+
+# Separate numbers
+for i in my_list:
+    if i % 10 == 0:
+        divisible.append(i)
+    else:
+        not_divisible.append(i)
+
+# Calculate squares
+for i in divisible:
+    square.append(i ** 2)
+
+# Calculate cubes
+for i in not_divisible:
+    cube.append(i ** 3)
+
+# Find common digits
+for i in square:
+    for j in str(i):
+        if j in str(cube) and j not in common_digits:
+            common_digits.append(j)
+
+# Sort lists
+square.sort()
+cube.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Divisible by 10:", divisible)
+print("Not Divisible by 10:", not_divisible)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Common Digits:", common_digits)
+
+print("Total Square Elements:", len(square))
+print("Total Cube Elements:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
