@@ -1243,3 +1243,74 @@ print("Cube Sum:", sum(cube))
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+# QUE 26
+my_list = [13, 24, 35, 46, 57, 68, 79, 80, 91, 100]
+
+div2 = []
+div3 = []
+neither = []
+
+common = []
+common2 = []
+
+merged = []
+unique = []
+
+# Separate numbers
+for i in my_list:
+    if i % 2 == 0:
+        div2.append(i)
+
+    if i % 3 == 0:
+        div3.append(i)
+
+    if i % 2 != 0 and i % 3 != 0:
+        neither.append(i)
+
+# Find common elements between div2 and div3
+for i in div2:
+    if i in div3:
+        common.append(i)
+
+# Find common elements between div2 and neither
+for i in div2:
+    if i in neither:
+        common2.append(i)
+
+# Merge all lists
+merged = div2 + div3 + neither
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Sort in descending order
+unique.sort(reverse=True)
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Divisible by 2:", div2)
+print("Divisible by 3:", div3)
+print("Neither Divisible by 2 nor 3:", neither)
+
+print("Common in First and Second:", common)
+print("Common in First and Third:", common2)
+
+print("Merged List:", merged)
+print("Final List:", unique)
+
+print("Count:", len(unique))
+print("Sum:", sum(unique))
+print("Maximum:", max(unique))
+print("Minimum:", min(unique))
+
+print("Tuple:", t)
