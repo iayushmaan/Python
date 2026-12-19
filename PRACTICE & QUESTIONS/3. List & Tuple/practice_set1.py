@@ -1314,3 +1314,84 @@ print("Maximum:", max(unique))
 print("Minimum:", min(unique))
 
 print("Tuple:", t)
+
+
+
+
+
+
+
+
+# QUE 27
+my_list = [12, 15, 18, 20, 25, 30, 35, 40, 45, 50]
+
+div2and5 = []
+div3 = []
+neither = []
+
+common = []
+only_one = []
+
+merged = []
+unique = []
+
+# Separate numbers
+for i in my_list:
+    if i % 2 == 0 and i % 5 == 0:
+        div2and5.append(i)
+
+    if i % 3 == 0:
+        div3.append(i)
+
+    if i % 2 != 0 and i % 3 != 0 and i % 5 != 0:
+        neither.append(i)
+
+# Find common elements
+for i in div2and5:
+    if i in div3:
+        common.append(i)
+
+# Merge all lists
+merged = div2and5 + div3 + neither
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Find elements present in only one list
+for i in unique:
+    count = 0
+
+    if i in div2and5:
+        count += 1
+    if i in div3:
+        count += 1
+    if i in neither:
+        count += 1
+
+    if count == 1:
+        only_one.append(i)
+
+# Sort final list
+unique.sort()
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Divisible by Both 2 and 5:", div2and5)
+print("Divisible by 3:", div3)
+print("Neither Divisible by 2, 3 nor 5:", neither)
+
+print("Common Elements:", common)
+print("Elements in Only One List:", only_one)
+
+print("Merged List:", merged)
+print("Final List:", unique)
+
+print("Count:", len(unique))
+print("Sum:", sum(unique))
+print("Maximum:", max(unique))
+print("Minimum:", min(unique))
+
+print("Tuple:", t)
