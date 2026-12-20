@@ -1395,3 +1395,60 @@ print("Maximum:", max(unique))
 print("Minimum:", min(unique))
 
 print("Tuple:", t)
+
+
+
+
+
+
+# QUE 28
+my_list = [121, 144, 169, 180, 196, 225, 250, 256, 289, 300]
+
+perfect = []
+non_perfect = []
+square_root = []
+cube = []
+
+# Separate perfect and non-perfect square numbers
+for i in my_list:
+    if int(i ** 0.5) ** 2 == i:
+        perfect.append(i)
+    else:
+        non_perfect.append(i)
+
+# Calculate square roots
+for i in perfect:
+    square_root.append(int(i ** 0.5))
+
+# Calculate cubes
+for i in non_perfect:
+    cube.append(i ** 3)
+
+# Sort lists
+square_root.sort()
+cube.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(square_root)
+t2 = tuple(cube)
+
+print("Perfect Squares:", perfect)
+print("Non-Perfect Squares:", non_perfect)
+
+print("Square Root List:", square_root)
+print("Cube List:", cube)
+
+print("Square Root Count:", len(square_root))
+print("Cube Count:", len(cube))
+
+print("Square Root Sum:", sum(square_root))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square Root:", max(square_root))
+print("Minimum Square Root:", min(square_root))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Square Root Tuple:", t1)
+print("Cube Tuple:", t2)
