@@ -1452,3 +1452,67 @@ print("Minimum Cube:", min(cube))
 
 print("Square Root Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+# QUE 29
+list1 = [12, 25, 36, 45, 50, 64, 75, 81]
+list2 = [25, 30, 36, 40, 50, 60, 75, 90]
+
+common = []
+only_list1 = []
+only_list2 = []
+either = []
+merged = []
+unique = []
+
+# Find common elements
+for i in list1:
+    if i in list2:
+        common.append(i)
+
+# Find elements only in list1
+for i in list1:
+    if i not in list2:
+        only_list1.append(i)
+
+# Find elements only in list2
+for i in list2:
+    if i not in list1:
+        only_list2.append(i)
+
+# Find elements present in either list but not both
+either = only_list1 + only_list2
+
+# Merge both lists
+merged = list1 + list2
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Sort in descending order
+unique.sort(reverse=True)
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Common Elements:", common)
+print("Only in List1:", only_list1)
+print("Only in List2:", only_list2)
+print("Either List:", either)
+
+print("Merged List:", merged)
+print("Final List:", unique)
+
+print("Count:", len(unique))
+print("Sum:", sum(unique))
+print("Maximum:", max(unique))
+print("Minimum:", min(unique))
+
+print("Tuple:", t)
