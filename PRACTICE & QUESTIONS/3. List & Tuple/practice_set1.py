@@ -1516,3 +1516,77 @@ print("Maximum:", max(unique))
 print("Minimum:", min(unique))
 
 print("Tuple:", t)
+
+
+
+
+
+
+
+# QUE 30
+my_list = [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65]
+
+even = []
+odd = []
+square = []
+cube = []
+common = []
+merged = []
+unique = []
+
+# Separate even and odd numbers
+for i in my_list:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+# Calculate squares of even numbers
+for i in even:
+    square.append(i ** 2)
+
+# Calculate cubes of odd numbers
+for i in odd:
+    cube.append(i ** 3)
+
+# Find common elements
+for i in square:
+    if i in cube:
+        common.append(i)
+
+# Merge both lists
+merged = square + cube
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Sort final list
+unique.sort()
+
+# Convert into tuple
+t = tuple(unique)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Common Elements:", common)
+
+print("Square Count:", len(square))
+print("Cube Count:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square:", max(square))
+print("Minimum Square:", min(square))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Final List:", unique)
+print("Final Tuple:", t)
