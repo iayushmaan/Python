@@ -1590,3 +1590,69 @@ print("Minimum Cube:", min(cube))
 
 print("Final List:", unique)
 print("Final Tuple:", t)
+
+
+
+
+
+
+
+# QUE 31
+my_list = [14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91]
+
+div2and7 = []
+div7not2 = []
+square = []
+cube = []
+common = []
+
+# Separate numbers
+for i in my_list:
+    if i % 7 == 0 and i % 2 == 0:
+        div2and7.append(i)
+    elif i % 7 == 0 and i % 2 != 0:
+        div7not2.append(i)
+
+# Calculate squares
+for i in div2and7:
+    square.append(i ** 2)
+
+# Calculate cubes
+for i in div7not2:
+    cube.append(i ** 3)
+
+# Find common elements
+for i in square:
+    if i in cube:
+        common.append(i)
+
+# Sort lists
+square.sort()
+cube.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Divisible by Both 2 and 7:", div2and7)
+print("Divisible by 7 but not 2:", div7not2)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Common Elements:", common)
+
+print("Square Count:", len(square))
+print("Cube Count:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Maximum Square:", max(square))
+print("Minimum Square:", min(square))
+
+print("Maximum Cube:", max(cube))
+print("Minimum Cube:", min(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
