@@ -1656,3 +1656,92 @@ print("Minimum Cube:", min(cube))
 
 print("Square Tuple:", t1)
 print("Cube Tuple:", t2)
+
+
+
+
+
+
+
+
+# QUE 32
+list1 = [12, 18, 24, 30, 36, 42, 48, 54]
+list2 = [15, 18, 27, 30, 39, 42, 51, 60]
+
+common = []
+only_list1 = []
+only_list2 = []
+merged = []
+unique = []
+
+even = []
+odd = []
+square = []
+cube = []
+
+# Find common elements
+for i in list1:
+    if i in list2:
+        common.append(i)
+
+# Find unique elements in list1
+for i in list1:
+    if i not in list2:
+        only_list1.append(i)
+
+# Find unique elements in list2
+for i in list2:
+    if i not in list1:
+        only_list2.append(i)
+
+# Merge both lists
+merged = list1 + list2
+
+# Remove duplicates
+for i in merged:
+    if i not in unique:
+        unique.append(i)
+
+# Separate even and odd numbers
+for i in unique:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+# Calculate squares and cubes
+for i in even:
+    square.append(i ** 2)
+
+for i in odd:
+    cube.append(i ** 3)
+
+# Sort lists
+square.sort(reverse=True)
+cube.sort(reverse=True)
+
+# Convert into tuples
+t1 = tuple(square)
+t2 = tuple(cube)
+
+print("Common Elements:", common)
+print("Only in List1:", only_list1)
+print("Only in List2:", only_list2)
+
+print("Merged List:", merged)
+print("Unique List:", unique)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+print("Square List:", square)
+print("Cube List:", cube)
+
+print("Square Count:", len(square))
+print("Cube Count:", len(cube))
+
+print("Square Sum:", sum(square))
+print("Cube Sum:", sum(cube))
+
+print("Square Tuple:", t1)
+print("Cube Tuple:", t2)
