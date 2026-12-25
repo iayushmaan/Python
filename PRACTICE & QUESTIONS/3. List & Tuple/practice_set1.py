@@ -1820,3 +1820,60 @@ print("Maximum:", max(unique))
 print("Minimum:", min(unique))
 
 print("Tuple:", t)
+
+
+
+
+
+
+
+# QUE 34
+# Given list
+numbers = [8, 3, 12, 5, 16, 7, 20, 9, 24, 11]
+
+# Separating even and odd index elements
+even_index = numbers[::2]
+odd_index = numbers[1::2]
+
+print("Even Index Elements:", even_index)
+print("Odd Index Elements:", odd_index)
+
+# Sum of both lists
+print("Sum of Even Index List:", sum(even_index))
+print("Sum of Odd Index List:", sum(odd_index))
+
+# Common elements
+common = []
+
+for num in even_index:
+    if num in odd_index:
+        common.append(num)
+
+print("Common Elements:", common)
+
+# Sum of corresponding elements
+new_list = []
+
+for i in range(len(even_index)):
+    new_list.append(even_index[i] + odd_index[i])
+
+print("Sum of Corresponding Elements:", new_list)
+
+# Sorting the new list
+new_list.sort()
+
+print("Sorted New List:", new_list)
+
+# Reversing original list
+numbers.reverse()
+
+print("Reversed Original List:", numbers)
+
+# Converting list into tuple
+my_tuple = tuple(numbers)
+
+print("Tuple:", my_tuple)
+
+# Maximum and minimum
+print("Maximum Value:", max(my_tuple))
+print("Minimum Value:", min(my_tuple))
