@@ -1942,3 +1942,78 @@ print("Tuple:", my_tuple)
 # Sum and length
 print("Sum:", sum(my_tuple))
 print("Length:", len(my_tuple))
+
+
+
+
+
+
+
+
+
+
+# QUE 36
+# Given list
+numbers = [15, 8, 25, 12, 30, 7, 18, 40, 9, 22]
+
+# Separating numbers
+greater_20 = []
+less_equal_20 = []
+
+for num in numbers:
+    if num > 20:
+        greater_20.append(num)
+    else:
+        less_equal_20.append(num)
+
+print("Greater than 20:", greater_20)
+print("Less than or equal to 20:", less_equal_20)
+
+# Sum of both lists
+print("Sum of Greater List:", sum(greater_20))
+print("Sum of Smaller List:", sum(less_equal_20))
+
+# Common elements
+common = []
+
+for num in greater_20:
+    if num in less_equal_20:
+        common.append(num)
+
+print("Common Elements:", common)
+
+# Squares of numbers greater than 20
+squares = []
+
+for num in greater_20:
+    squares.append(num ** 2)
+
+print("Squares:", squares)
+
+# Cubes of numbers less than or equal to 20
+cubes = []
+
+for num in less_equal_20:
+    cubes.append(num ** 3)
+
+print("Cubes:", cubes)
+
+# Merging both lists
+new_list = squares + cubes
+
+# Sorting
+new_list.sort()
+
+print("Merged Sorted List:", new_list)
+
+# Removing largest element
+new_list.pop()
+
+print("Final List:", new_list)
+
+# Converting into tuple
+my_tuple = tuple(new_list)
+
+print("Tuple:", my_tuple)
+print("Length:", len(my_tuple))
+print("Sum:", sum(my_tuple))
