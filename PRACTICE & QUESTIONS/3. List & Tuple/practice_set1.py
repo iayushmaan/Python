@@ -1877,3 +1877,68 @@ print("Tuple:", my_tuple)
 # Maximum and minimum
 print("Maximum Value:", max(my_tuple))
 print("Minimum Value:", min(my_tuple))
+
+
+
+
+
+
+
+
+# QUE 35
+# Given list
+numbers = [14, 7, 21, 10, 35, 18, 42, 5, 28, 9]
+
+# Separating numbers
+div_by_2 = []
+div_by_3 = []
+div_by_both = []
+only_2 = []
+only_3 = []
+neither = []
+
+for num in numbers:
+    if num % 2 == 0:
+        div_by_2.append(num)
+
+    if num % 3 == 0:
+        div_by_3.append(num)
+
+    if num % 2 == 0 and num % 3 == 0:
+        div_by_both.append(num)
+
+    elif num % 2 == 0:
+        only_2.append(num)
+
+    elif num % 3 == 0:
+        only_3.append(num)
+
+    else:
+        neither.append(num)
+
+print("Divisible by 2:", div_by_2)
+print("Divisible by 3:", div_by_3)
+print("Divisible by both:", div_by_both)
+print("Only divisible by 2:", only_2)
+print("Only divisible by 3:", only_3)
+print("Neither divisible by 2 nor 3:", neither)
+
+# Merging all four exclusive groups
+new_list = only_2 + only_3 + div_by_both + neither
+
+# Removing duplicates
+new_list = list(set(new_list))
+
+# Sorting in descending order
+new_list.sort(reverse=True)
+
+print("Merged Unique List:", new_list)
+
+# Converting into tuple
+my_tuple = tuple(new_list)
+
+print("Tuple:", my_tuple)
+
+# Sum and length
+print("Sum:", sum(my_tuple))
+print("Length:", len(my_tuple))
